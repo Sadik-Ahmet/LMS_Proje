@@ -1,0 +1,48 @@
+{
+    "name": "Optik Cevap Formu (15 Soru)",
+    "examType": "optik-15",
+    "description": "15 soruluk, 4 şıklı (A, B, C, D) standart optik cevap formu",
+    "formConfig": {
+        "totalQuestions": 15,
+        "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+        ],
+        "layout": {
+            "startY": 0.12,
+            "endY": 0.95,
+            "startX": 0.15,
+            "endX": 0.85
+        }
+    },
+    "sections": {
+        "main": {
+            "name": "Ana Bölüm",
+            "questions": {
+                "1": "A",
+                "2": "A",
+                "3": "B",
+                "4": "C",
+                "5": "D",
+                "6": "A",
+                "7": "C",
+                "8": "A",
+                "9": "D",
+                "10": "C",
+                "11": "A",
+                "12": "B",
+                "13": "C",
+                "14": "B",
+                "15": "C"
+            }
+        }
+    },
+    "scoring": {
+        "correctPoints": 1,
+        "wrongPoints": 0,
+        "emptyPoints": 0
+    },
+    "createdAt": "2026-01-09T10:56:23Z"
+}

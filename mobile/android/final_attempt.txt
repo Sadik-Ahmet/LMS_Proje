@@ -1,0 +1,19 @@
+:ReactNative:Unexpected empty result of running '[node, C:\Users\Sadik\OneDrive\Masaüstü\Masaüstü\Code\LMS_Proje\mobile\node_modules\@react-native-community\cli\build\bin.js, config]' command.
+:ReactNative:Running '[node, C:\Users\Sadik\OneDrive\Masaüstü\Masaüstü\Code\LMS_Proje\mobile\node_modules\@react-native-community\cli\build\bin.js, config]' command failed.
+
+FAILURE: Build failed with an exception.
+
+* Where:
+Script 'C:\Users\Sadik\OneDrive\Masa�st�\Masa�st�\Code\LMS_Proje\mobile\node_modules\@react-native-community\cli-platform-android\native_modules.gradle' line: 391
+
+* What went wrong:
+A problem occurred evaluating script.
+> node:internal/modules/cjs/loader:1424  throw err;  ^Error: Cannot find module 'C:\Users\Sadik\OneDrive\MasaÃ¼stÃ¼\MasaÃ¼stÃ¼\Code\LMS_Proje\mobile\node_modules\@react-native-community\cli\build\bin.js'    at Module._resolveFilename (node:internal/modules/cjs/loader:1421:15)    at defaultResolveImpl (node:internal/modules/cjs/loader:1059:19)    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1064:22)    at Module._load (node:internal/modules/cjs/loader:1227:37)    at TracingChannel.traceSync (node:diagnostics_channel:328:14)    at wrapModuleLoad (node:internal/modules/cjs/loader:245:24)    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:154:5)    at node:internal/main/run_main_module:33:47 {  code: 'MODULE_NOT_FOUND',  requireStack: []}Node.js v24.12.0
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.
+
+BU�LD FAILED in 903ms

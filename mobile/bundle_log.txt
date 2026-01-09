@@ -1,0 +1,2 @@
+warn Package rn-fetch-blob contains invalid configuration: "dependency.hooks" is not allowed. Please verify it's properly linked using "npx react-native config" command and contact the package maintainers about this.
+error No Metro config found in C:\Users\Sadik\OneDrive\Masaüstü\Masaüstü\Code\LMS_Proje\mobile.

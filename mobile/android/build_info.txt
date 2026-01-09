@@ -1,0 +1,30 @@
+Initialized native services in: C:\Users\Sadik\.gradle\native
+Initialized jansi services in: C:\Users\Sadik\.gradle\native
+Received JVM installation metadata from 'C:\Program Files\Eclipse Adoptium\jdk-17.0.13.11-hotspot': {JAVA_HOME=C:\Program Files\Eclipse Adoptium\jdk-17.0.13.11-hotspot, JAVA_VERSION=17.0.13, JAVA_VENDOR=Eclipse Adoptium, RUNTIME_NAME=OpenJDK Runtime Environment, RUNTIME_VERSION=17.0.13+11, VM_NAME=OpenJDK 64-Bit Server VM, VM_VERSION=17.0.13+11, VM_VENDOR=Eclipse Adoptium, OS_ARCH=amd64}
+The client will now receive all logging from the daemon (pid: 14768). The daemon log file: C:\Users\Sadik\.gradle\daemon\8.3\daemon-14768.out.log
+Starting 16th build in daemon [uptime: 17 mins 13.275 secs, performance: 100%, GC rate: 0.00/s, heap usage: 0% of 2 GiB, non-heap usage: 6% of 512 MiB]
+Using 16 worker leases.
+Now considering [C:\Users\Sadik\OneDrive\Masaüstü\Masaüstü\Code\LMS_Proje\mobile\android] as hierarchies to watch
+Watching the file system is configured to be enabled if available
+File system watching is active
+Starting Build
+:ReactNative:Unexpected empty result of running '[node, C:\Users\Sadik\OneDrive\MasaÃ¼stÃ¼\MasaÃ¼stÃ¼\Code\LMS_Proje\mobile\node_modules\@react-native-community\cli\build\bin.js, config]' command.
+:ReactNative:Running '[node, C:\Users\Sadik\OneDrive\MasaÃ¼stÃ¼\MasaÃ¼stÃ¼\Code\LMS_Proje\mobile\node_modules\@react-native-community\cli\build\bin.js, config]' command failed.
+
+FAILURE: Build failed with an exception.
+
+* Where:
+Script 'C:\Users\Sadik\OneDrive\Masaüstü\Masaüstü\Code\LMS_Proje\mobile\node_modules\@react-native-community\cli-platform-android\native_modules.gradle' line: 391
+
+* What went wrong:
+A problem occurred evaluating script.
+> node:internal/modules/cjs/loader:1424  throw err;  ^Error: Cannot find module 'C:\Users\Sadik\OneDrive\MasaÃƒÂ¼stÃƒÂ¼\MasaÃƒÂ¼stÃƒÂ¼\Code\LMS_Proje\mobile\node_modules\@react-native-community\cli\build\bin.js'    at Module._resolveFilename (node:internal/modules/cjs/loader:1421:15)    at defaultResolveImpl (node:internal/modules/cjs/loader:1059:19)    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1064:22)    at Module._load (node:internal/modules/cjs/loader:1227:37)    at TracingChannel.traceSync (node:diagnostics_channel:328:14)    at wrapModuleLoad (node:internal/modules/cjs/loader:245:24)    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:154:5)    at node:internal/main/run_main_module:33:47 {  code: 'MODULE_NOT_FOUND',  requireStack: []}Node.js v24.12.0
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --debug option to get more log output.
+> Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.
+
+BUÝLD FAILED in 943ms
+Watched directory hierarchies: []
